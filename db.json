@@ -1,0 +1,53 @@
+{
+  "todos": [
+    {
+      "id": "1",
+      "title": "Долоо хоногийн тайлан бичих",
+      "description": "Багийн уулзалтын өмнө долоо хоногийн ахиц дэвшлийн тайланг бэлтгэх.",
+      "completed": true,
+      "priority": "high",
+      "createdAt": "2026-06-10T09:00:00.000Z"
+    },
+    {
+      "id": "2",
+      "title": "Дугуй засах",
+      "description": "Урд дугуйны даралт шалгаж, хэрэгтэй бол насос дарах.",
+      "completed": false,
+      "priority": "low",
+      "createdAt": "2026-06-11T14:30:00.000Z"
+    },
+    {
+      "id": "3",
+      "title": "Ном унших — 30 минут",
+      "description": "Орой унтахын өмнө дор хаяж 30 минут ном унших дадал хэвшүүлэх.",
+      "completed": true,
+      "priority": "medium",
+      "createdAt": "2026-06-08T20:00:00.000Z"
+    },
+    {
+      "id": "4",
+      "title": "Дентист дээр захиалга авах",
+      "description": "Хагас жилийн шүдний үзлэгт цаг авах.",
+      "completed": false,
+      "priority": "medium",
+      "createdAt": "2026-06-12T08:15:00.000Z"
+    },
+    {
+      "id": "6",
+      "title": "Цахим шуудан цэгцлэх",
+      "description": "Inbox-ийг 0 болгож, хуучин захидлуудыг архивлах.",
+      "completed": true,
+      "priority": "low",
+      "createdAt": "2026-06-05T11:00:00.000Z"
+    },
+    {
+      "title": "todo hiij duusgaww",
+      "description": "shaardlagiin daguu hiiw",
+      "completed": true,
+      "priority": "high",
+      "createdAt": "2026-06-19T09:39:06.234Z",
+      "id": "MnN5v4ZrLZY"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
